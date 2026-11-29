@@ -22,8 +22,8 @@ Pasta local: `/home/diego/ai/ai-engineering-from-scratch`
 - [x] 06 — python-environments
 - [x] 07 — docker-for-ai
 - [x] 08 — editor-setup
-- [ ] 09 — data-management  <- próxima
-- [ ] 10 — terminal-and-shell
+- [x] 09 — data-management (datasets, streaming, Parquet vs CSV, split 70/15/15)
+- [ ] 10 — terminal-and-shell  <- próxima
 - [ ] 11 — linux-for-ai
 - [ ] 12 — debugging-and-profiling
 - [ ] 13 — python-for-ai-engineering
