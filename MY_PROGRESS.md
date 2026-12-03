@@ -26,7 +26,11 @@ Pasta local: `/home/diego/ai/ai-engineering-from-scratch`
 - [x] 10 — terminal-and-shell
 - [x] 11 — linux-for-ai
 - [x] 12 — debugging-and-profiling
-- [ ] 13 — python-for-ai-engineering  <- próxima
+- [ ] 13 — python-for-ai-engineering  <- em andamento
+  - Parou em 2026-12-02: exercício 2 (`median`), arquivo `learning-artifacts/00-13/ex2_median.py`, falta escrever o código
+  - Já respondido: índices do meio, mediana de `[2, 4, 7, 9]` = 5.5, condição de ímpar `n % 2 != 0`; vizinho da esquerda é `meio - 1`; falta decidir entre `sorted()` e `.sort()`
+  - Revisar: nomes/referências (`b = a` x cópia, `[[0] * 2] * 3`)
+  - Depois: exercícios 3, 4, 5 e 1, quiz da lição
 
 ## Próximas fases
 
