@@ -26,12 +26,20 @@ Pasta local: `/home/diego/ai/ai-engineering-from-scratch`
 - [x] 10 — terminal-and-shell
 - [x] 11 — linux-for-ai
 - [x] 12 — debugging-and-profiling
-- [ ] 13 — python-for-ai-engineering  <- em andamento
-  - Parou em 2026-12-02: exercício 2 (`median`), arquivo `learning-artifacts/00-13/ex2_median.py`, falta escrever o código
-  - Já respondido: índices do meio, mediana de `[2, 4, 7, 9]` = 5.5, condição de ímpar `n % 2 != 0`; vizinho da esquerda é `meio - 1`; falta decidir entre `sorted()` e `.sort()`
+- [x] 13 — python-for-ai-engineering (exercícios feitos com ajuda, quiz 1/2)
   - Revisar: nomes/referências (`b = a` x cópia, `[[0] * 2] * 3`)
-  - Depois: exercícios 3, 4, 5 e 1, quiz da lição
+  - Revisar: padronização usa média e desvio **só do treino** (data leakage)
+  - Revisar: `return` x `yield`
 
 ## Próximas fases
 
-- [ ] 01 — math-foundations
+- [ ] 07 — transformers-deep-dive (skim)  <- próxima
+- [ ] 11 — llm-engineering
+- [ ] 13 — tools-and-protocols
+- [ ] 14 — agent-engineering
+- [ ] 17 — infrastructure-and-production
+- [ ] 16 — multi-agent (seletiva)
+- [ ] 18 — ethics-safety (só o operacional)
+- [ ] 19 — capstones (1 ou 2)
+- Opcionais: 10 e 15
+- Puladas: 01 a 06, 08, 09 e 12
