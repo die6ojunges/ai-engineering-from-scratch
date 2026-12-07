@@ -33,7 +33,12 @@ Pasta local: `/home/diego/ai/ai-engineering-from-scratch`
 
 ## Próximas fases
 
-- [ ] 07 — transformers-deep-dive (skim)  <- próxima
+- [ ] 07 — transformers-deep-dive (skim)  <- em andamento
+  - [x] 01 — why-transformers (sem quiz)
+  - [x] 02 — self-attention (quiz 2/3)
+  - [x] 03 — multi-head-attention (sem quiz; KV cache e GQA)
+  - [x] 04 — positional-encoding (sem quiz; RoPE, contexto além do treino)
+  - Revisar: O(n²) vem da matriz n × n (cada token com todos os outros)
 - [ ] 11 — llm-engineering
 - [ ] 13 — tools-and-protocols
 - [ ] 14 — agent-engineering
